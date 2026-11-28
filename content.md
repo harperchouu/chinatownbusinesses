@@ -16,3 +16,39 @@ A memorable sentence from your reporting, pulled out of the story so it stands o
 ```
 
 A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+
+## Business Closures in Oakland Chinatown
+
+Explore the locations of businesses in Oakland Chinatown.
+
+```embed
+<iframe
+  src="http://localhost:8000/business.html"
+  width="100%"
+  height="600"
+  style="border: none;"
+  title="Oakland Chinatown Business Map">
+</iframe>
+```
+
+A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+
+``` 
+embed: grid
+columns: 2
+aspect: 3x2
+gap: 1rem
+size: large
+
+---
+embed: image
+source: IMG_4991.JPG
+alt: Oakland Chinatown street
+
+---
+embed: image
+source: DJI_20261117165527_0212_D.JPG
+alt: Aerial view of Oakland Chinatown
+```
+
+A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
