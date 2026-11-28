@@ -16,11 +16,11 @@
 # Google Doc Link of your content.md file. This is optional. If you don't 
 # set this, it will default to the content.md file on Github. The Doc must
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
-content_url = "https://drive.google.com/file/d/1-vIvOcgFt5_wXL_dh_zwzRuClwWs7Hgu/view?usp=sharing"
-title = "Chinatown's Disappearing Businesses"
+content_url = ""
+title = "After the Pandemic, Oakland Chinatown Is Still Recovering"
 tagline = "A sentence or two that sets up the story and makes the reader want to scroll."
-byline = "By Your Name"
-date = ""
+byline = "By Harper Chou, Siyu Pan, Cadence Quranta"
+date = "11/28"
 # Short summary used by search engines and social media previews.
 description = ""
 language = "en"
@@ -34,26 +34,27 @@ favicon = ""
 # Small text at the very bottom of the page. Markdown links work here.
 footer = ""
 
+
 [opener]
 # The full-screen image or video behind the title. Use a .jpg/.png for an
 # image or an .mp4 for a short, silent, looping video. Leave it empty for a
 # solid block of screen_color.
-background = ""
+background = "assets/B_longstreetshot2.MP4"
 # background = "hero.jpg"
 # background = "hero-loop.mp4"
 # Still image shown while a background video loads (strongly recommended for video).
-poster = ""
+poster = "assets/DJI_20261117161011_0195_D.JPG"
 # Which part of the image stays visible when the screen is narrow:
 # "center", "top", "bottom", "left", "right", or e.g. "30% 60%".
 background_position = "center"
 # A tinted layer between the image and the text, so the text stays readable.
 screen_color = "#000000"
-screen_opacity = 0.45
+screen_opacity = 0.50
 # Where the title sits: top-left, top-center, top-right, middle-left,
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
 title_font = "Quattrocento"
-title_size = "5.5rem"
+title_size = "4.7rem"
 title_weight = 700
 title_color = "#ffffff"
 # Set to true when the title is already part of the image. The title stays in
@@ -84,12 +85,12 @@ audio_label_on = "Mute"
 fade_sound_after_scroll = true
 
 [text]
-font = "Fanwood Text"
+font = "Times new roman"
 heading_font = "Quattrocento"
 # Small text: captions, byline, dateline, footer, and the text inside
 # timelines and story maps. Usually a sans-serif.
 secondary_font = "Source Sans 3"
-font_size = "1.3rem"
+font_size = "1.2rem"
 line_height = 1.6
 color = "#1f1f1f"
 background = "#fffdf9"
@@ -168,3 +169,4 @@ trusted_script_domains = [
 # file = "MyFont-Bold.woff2"
 # weight = 700
 # style = "normal"
+
