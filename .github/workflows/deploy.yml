@@ -52,7 +52,7 @@ jobs:
         run: npm run build
 
       - name: Copy business map to published site
-  run: cp business.html _site/business.html
+        run: cp business.html _site/business.html
 
       # When the story is read from a Google Doc ([site] content_url), the
       # downloaded copy is saved as content.remote.md (and pasted pictures as
