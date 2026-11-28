@@ -23,7 +23,7 @@ Explore the locations of businesses in Oakland Chinatown.
 
 ```embed
 <iframe
-  src="http://localhost:8000/business.html"
+  src="business.html"
   width="100%"
   height="600"
   style="border: none;"
@@ -42,7 +42,7 @@ size: large
 
 ---
 embed: image
-source: IMG_4991.JPG
+source: IMG_4990.JPG
 alt: Oakland Chinatown street
 
 ---
