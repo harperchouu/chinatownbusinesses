@@ -17,7 +17,7 @@
 # set this, it will default to the content.md file on Github. The Doc must
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
 content_url = ""
-title = "After the Pandemic, Oakland Chinatown Is Still Recovering"
+title = "   After the Pandemic, Oakland Chinatown Is Still Recovering"
 tagline = "A sentence or two that sets up the story and makes the reader want to scroll."
 byline = "By Harper Chou, Siyu Pan, Cadence Quranta, Makori Ongechi"
 date = "11/28"
