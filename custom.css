@@ -36,6 +36,19 @@ h2{
 
 }
 
+
+.article-chart {
+  width: 100%;
+  max-width: 640px;
+  margin: 30px auto;
+}
+
+.article-chart iframe,
+.article-chart img {
+  width: 100%;
+  max-width: 100%;
+}
+
 /* Rules can respond to screen size too. */
 @media (max-width: 767px) {
   .framed img {
