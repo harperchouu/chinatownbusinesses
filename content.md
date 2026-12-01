@@ -82,15 +82,20 @@ poster: IMG_4990.JPG
 length: 5
 
 ---
-at: 15
 
-**The video only moves when you scroll.**
+at: 10
 
----
-at: 50
 position: left
 
-Halfway through.
+Oakland Chinatown has long been a center of business and community life.
+
+---
+
+at: 30
+
+position: left
+
+But in recent years, many businesses have struggled to stay open.
 
 ---
 at: 85
