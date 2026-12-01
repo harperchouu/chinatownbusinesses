@@ -6,7 +6,7 @@
   This note is a hidden comment and never appears on the website.
 -->
 
-Start writing your story here. Replace this paragraph with your own words. Everything you type in this file appears in the reading column below the opener, and the title, tagline and byline come from settings.toml.
+The repercussions of Covid 19 still hit Oakland Chinatown, where lots of shops curtail their business hours and pedestrians worried about their safety. However, with the development of security measures and precedent success in San Francisco Chinatown, more and more are growing optimistic and coming back for resurrection.
 
 ```
 embed: pullquote
@@ -85,15 +85,11 @@ length: 5
 
 at: 10
 
-position: left
-
 Oakland Chinatown has long been a center of business and community life.
 
 ---
 
 at: 30
-
-position: left
 
 But in recent years, many businesses have struggled to stay open.
 
