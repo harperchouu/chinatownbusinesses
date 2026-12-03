@@ -55,17 +55,7 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 ```embed
 <div class="article-chart">
-  <div id="datawrapper-vis-8AzSQ" style="min-height:411px;">
-    <script type="text/javascript" defer
-      src="https://datawrapper.dwcdn.net/8AzSQ/embed.js"
-      charset="utf-8"
-      data-target="#datawrapper-vis-8AzSQ">
-    </script>
-    <noscript>
-      <img src="https://datawrapper.dwcdn.net/8AzSQ/full.png"
-           alt="Opened business in Oakland Chinatown (2025) (Line chart)" />
-    </noscript>
-  </div>
+  <div class="flourish-embed flourish-chart" data-src="visualisation/31111821"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31111821/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31111821"><a href="https://public.flourish.studio/visualisation/31111821/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31111821/visualisation.json?ref=embed-script</a></div>
 </div>
 ```
 
