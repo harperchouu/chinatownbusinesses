@@ -68,7 +68,7 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 ```
 embed: scrollvideo
 source: walking.mp4
-poster: IMG_4990.JPG
+poster: crossroad.png
 length: 5
 
 ---
