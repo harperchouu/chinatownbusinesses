@@ -48,7 +48,9 @@ alt: closed business4
 
 ```
 
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+Oakland city data shows that since 2021, at least TK businesses have closed in Chinatown. TK, TK and TK across the area shut their doors. This number only includes closures that were independently verified by UC Berkeley, through in-person visits or interviews. It is likely an undercount. 
+
+Community leaders, business owners, and residents said this wave of business closures has largely been due to repercussions of the COVID-19 pandemic.
 
 ## Business Closures in Oakland Chinatown
 
@@ -67,47 +69,50 @@ aspect: 16x9
   title="Oakland Chinatown Business Map">
 </iframe>
 ```
+Businesses in Chinatown had already been struggling for over a decade.
 
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+Chinatown saw a wave of business closures after national economic downturns in the early 2000s, and again in 2008, trickled down to the local level, according to Sandra Ue, constituent services director for district 2 councilmember Charlene Wang, who has lived in Chinatown for 45 years and has served on the boards of the Oakland Chinatown Improvement Center and the Oakland Asian Cultural Center.
 
-``` 
-embed: grid
-columns: 2
-aspect: 3x2
-gap: 1rem
-size: large
+Another wave of business closures hit after Oakland passed a citywide law in 2015 that raised the minimum wage from $9 to $12.5 - driving up costs for local businesses. Just a few months later, Carl Chan, a board member of Oakland Chinatown Chamber of Commerce, [told](https://www.sfchronicle.com/bayarea/article/Minimum-wage-hike-hurts-Oakland-Chinatown-6133798.php)The San Francisco Chronicle that four restaurants and six grocery stores in the area had closed, at least in part due to the law. Many other businesses that did not shut their doors were struggling, Ue said.
 
----
-embed: image
-source: IMG_4990.JPG
-alt: Oakland Chinatown street
+“But they just kept thinking, ‘maybe in a few years things will pick back up,’” she said.
 
----
-embed: image
-source: DJI_20261117165527_0212_D.JPG
-alt: Aerial view of Oakland Chinatown
+Then came COVID-19.
+
+Many businesses that had managed to hold on through the years finally shuttered their doors due to the pandemic, Ue said.
+
+“When COVID hit, we saw everything shut down,” Ue said. “Chinatown and Little Saigon were ghost towns.”
+
+At the beginning of the pandemic, anti-Asian misinformation spread across the country - including in Oakland Chinatown. 
+
+“People were outright saying ‘don’t go to Chinatown, you’ll get sick,’” she said.
+
+The stigma meant fewer visitors, and lockdowns and local health advisories meant fewer residents on the streets. Local businesses saw a drop in customers and income, Ue said. She said Chinatown was hit particularly hard because many of its businesses are food-based - restaurants, grocery stores and produce markets - that rely on customers to buy goods in person. Unlike businesses in other parts of Oakland, business owners struggled to pivot to online sales, Ue said. Many business owners are older and not tech savvy, she said. Others couldn’t afford the fees required to sign up for online delivery services. 
+
+Some businesses that stayed open began closing earlier in the evening.
+
+David Chen, the owner of World Ginseng Center said his shop now closes at 4:30 p.m., about half an hour earlier than it did before the pandemic. 
+
+“There’s no one around, so we might as well close,” Chen said in Mandarin.
+
 ```
+embed: pullquote
+cite: Sandra Ue, Constituent Services Director for District 2 Councilmember Charlene Wang
 
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+“Every few years, something else happens, and even the struggling businesses, they can only go so far. At some point, they have to throw in the towel.”
+```
+Crime also increased during the pandemic.
+
+Oakland Chinatown’s crime data shows a sharp rebound in several types of reported crime during the COVID-19 pandemic. Between 2020 and 2022, reported auto burglaries more than doubled, while vandalism cases increased by nearly 60%. Commercial burglaries also rose between 2020 and 2022. Danny Huang, owner of New Hop Lung Market, said she heard that someone had taken the entire cash register from the shop next door. The neighboring shop has since closed, Huang said.
+
+“But when you have the hate crimes and the physical assaults and the crime in general, then even the locals were not coming out,” Ue said.
 
 ```embed
 <div class="article-chart">
   <div class="flourish-embed flourish-chart" data-src="visualisation/31111821"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31111821/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31111821"><a href="https://public.flourish.studio/visualisation/31111821/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31111821/visualisation.json?ref=embed-script</a></div>
 </div>
 ```
-
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
-
-```
-embed: pullquote
-cite: Someone you interviewed
-
-A memorable sentence from your reporting, pulled out of the story so it stands on its own.
-```
-
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
-
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+Although reported crime in several categories has declined since then, the fear of crime appears to have lingered. Some community members say they still feel unsafe in Chinatown, despite the improving crime figures. 
 
 ```
 embed: scrollvideo
@@ -133,9 +138,5 @@ at: 85
 Almost there.
 ```
 
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
-
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
-
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+Zuolin Ma, president of the Taishan Association, was granted a patrol badge by the City of Oakland. Twice a day, Ma and his team of XX volunteers take to the streets of Chinatown, wearing fluorescent yellow safety vests and sometimes carrying stun batons, to patrol the neighborhood and report potential criminal activity.
 
