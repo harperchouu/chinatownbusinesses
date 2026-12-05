@@ -13,7 +13,7 @@ The impact remains visible today.
 ``` 
 embed: grid
 columns: 4
-aspect: 3x2
+aspect: 16x9
 gap: 1rem
 size: large
 
