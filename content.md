@@ -6,7 +6,9 @@
   This note is a hidden comment and never appears on the website.
 -->
 
-The repercussions of Covid 19 still hit Oakland Chinatown, where lots of shops curtail their business hours and pedestrians worried about their safety. However, with the development of security measures and precedent success in San Francisco Chinatown, more and more are growing optimistic and coming back for resurrection.
+The COVID-19 pandemic hit Oakland Chinatown hard, members of the community said. The area experienced a wave of crime, including anti-Asian violence. Street traffic slowed to a halt. Many businesses that had managed to hang on through national economic downturns and a [2015 law](https://www.sfchronicle.com/bayarea/article/Minimum-wage-hike-hurts-Oakland-Chinatown-6133798.php)that raised the city’s minimum wage - finally shuttered their doors.
+
+The impact remains visible today. 
 
 ```
 embed: pullquote
