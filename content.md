@@ -10,11 +10,33 @@ The COVID-19 pandemic hit Oakland Chinatown hard, members of the community said.
 
 The impact remains visible today. 
 
-```
-embed: pullquote
-cite: Someone you interviewed
+``` 
+embed: grid
+columns: 4
+aspect: 3x2
+gap: 1rem
+size: large
 
-A memorable sentence from your reporting, pulled out of the story so it stands on its own.
+---
+embed: image
+source: closed1.JPG
+alt: closed business 1
+
+---
+embed: image
+source: closed2.JPG
+alt: closed business 2
+
+---
+embed: image
+source: closed3.JPG
+alt: closed business3
+
+---
+embed: image
+source: closed4.JPG
+alt: closed business4
+
 ```
 
 A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
@@ -62,6 +84,13 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 ```
 
 A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+
+```
+embed: pullquote
+cite: Someone you interviewed
+
+A memorable sentence from your reporting, pulled out of the story so it stands on its own.
+```
 
 A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
 
