@@ -13,7 +13,7 @@ The impact remains visible today.
 ``` 
 embed: grid
 columns: 2
-aspect: 16x9
+aspect: 3x2
 gap: 1rem
 size: large
 
@@ -32,7 +32,7 @@ alt: closed business 2
 ``` 
 embed: grid
 columns: 2
-aspect: 16x9
+aspect: 3x2
 gap: 1rem
 size: large
 
