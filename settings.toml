@@ -54,14 +54,14 @@ screen_opacity = 0.50
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
 title_font = "Quattrocento"
-title_size = "65px"
+title_size = "59px"
 title_weight = 700
 title_color = "#ffffff"
 # Set to true when the title is already part of the image. The title stays in
 # the HTML for search engines and screen readers but is not displayed.
 hide_title = false
 tagline_font = "Quattrocento"
-tagline_size = "1.5rem"
+tagline_size = "1.0rem"
 tagline_color = "#ffffff"
 # Soft shadow behind the title text to lift it off the image.
 text_shadow = true
