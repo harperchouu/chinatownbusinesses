@@ -54,7 +54,11 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 Explore the locations of businesses in Oakland Chinatown.
 
-```embed
+``` 
+embed: iframe
+lock_scroll: true
+aspect: 16x9
+
 <iframe
   src="./business.html"
   width="100%"
