@@ -19,12 +19,12 @@ size: large
 
 ---
 embed: image
-source: closed1.JPG
+source: for sale-3.jpg
 alt: closed business 1
 
 ---
 embed: image
-source: closed2.JPG
+source: for sale-4.jpg
 alt: closed business 2
 
 ```
@@ -38,12 +38,12 @@ size: large
 
 ---
 embed: image
-source: closed3.JPG
+source: for sale.jpg
 alt: closed business3
 
 ---
 embed: image
-source: closed4.JPG
+source: for sale-6.JPG
 alt: closed business4
 
 ```
