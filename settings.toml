@@ -54,7 +54,7 @@ screen_opacity = 0.50
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
 title_font = "Times New Roman"
-title_size = "61px"
+title_size = "65px"
 title_weight = 700
 title_color = "#ffffff"
 # Set to true when the title is already part of the image. The title stays in
@@ -66,7 +66,7 @@ tagline_color = "#ffffff"
 # Soft shadow behind the title text to lift it off the image.
 text_shadow = true
 # Widest the title block may grow. "75vw" is three quarters of the screen.
-max_width = "75vw"
+max_width = "80vw"
 # "100vh" fills the whole screen. Try "80vh" for a shorter opener.
 height = "100vh"
 scroll_indicator = true
@@ -101,9 +101,9 @@ link_color = "#0b5fa5"
 max_width = "40rem"
 paragraph_spacing = "1.3em"
 # Color of the bar beside an indented quotation (leave empty to use link_color).
-blockquote_color = ""
+blockquote_color = "#708090"
 pullquote_font = "Times New Roman"
-pullquote_size = "2.1rem"
+pullquote_size = "1.8rem"
 pullquote_color = ""
 # Bootstrap classes added to every table. Options include table-bordered,
 # table-striped, table-hover, table-sm. Use "table" alone for plain lines.
