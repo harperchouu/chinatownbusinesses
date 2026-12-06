@@ -47,8 +47,54 @@ L.tileLayer(
 
 ).addTo(map);
 
+  const businessIcon = L.divIcon({
+  className: 'business-icon',
+  html: `
+    <svg width="26" height="26" viewBox="0 0 24 24">
+
+      <!-- Store building -->
+      <rect
+        x="4" y="9"
+        width="16" height="13"
+        rx="1"
+        fill="#A65D37"
+        stroke="white"
+        stroke-width="1"
+      />
+
+      <!-- Store awning -->
+      <path
+        d="M2 9 L5 2 H19 L22 9 Z"
+        fill="#A65D37"
+        stroke="white"
+        stroke-width="1.2"
+        stroke-linejoin="round"
+      />
+
+      <!-- Door -->
+      <rect
+        x="13" y="14"
+        width="4" height="8"
+        fill="white"
+      />
+
+      <!-- Window -->
+      <rect
+        x="7" y="13"
+        width="4" height="5"
+        rx="0.5"
+        fill="white"
+      />
+
+    </svg>
+  `,
+  iconSize: [26, 26],
+  iconAnchor: [13, 13],
+  popupAnchor: [0, -13]
+});
+
   // Load business data
-  fetch('assets/chinatown1.geojson')
+  fetch('assets/verfied.geojson')
     .then(response => {
       if (!response.ok) {
         throw new Error('Unable to load GeoJSON');
