@@ -52,7 +52,7 @@ screen_color = "#000000"
 screen_opacity = 0.50
 # Where the title sits: top-left, top-center, top-right, middle-left,
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
-align = "bottom-left"
+align = "middle-center"
 title_font = "Times New Roman"
 title_size = "65px"
 title_weight = 700
