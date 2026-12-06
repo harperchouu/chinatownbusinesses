@@ -43,7 +43,7 @@ alt: closed business3
 
 ---
 embed: image
-source: for sale-6.JPG
+source: for sale-6.jpg
 alt: closed business4
 
 ```
