@@ -110,7 +110,7 @@ h2{
   }
 }
 
-/* Map title, description and source alignment */
+
 .map-header,
 .map-source {
   width: min(64rem, 95vw);
@@ -121,14 +121,14 @@ h2{
   box-sizing: border-box;
 }
 
-/* Map title */
+
 .map-header h2 {
   margin-top: 0;
   margin-bottom: 12px;
   white-space: normal;
 }
 
-/* Map description */
+
 .map-header p.map-description {
   font-size: 15px !important;
   color: #808080 !important;
@@ -138,13 +138,15 @@ h2{
   max-width: none;
 }
 
-/* Map spacing */
+
+
 .story-embed.business-map {
   margin-top: 16px;
-  margin-bottom: 8px;
+  margin-bottom: 48px !important;
 }
 
-/* Map source */
+
+
 .map-source {
   font-size: 13px;
   color: #808080;
