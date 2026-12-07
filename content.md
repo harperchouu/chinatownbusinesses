@@ -29,6 +29,9 @@ Since 2021, at least 34 businesses have closed in Chinatown, according to an ana
 
 Community leaders, business owners, and residents said this wave of business closures has largely been due to repercussions of the COVID-19 pandemic.
 
+
+
+
 <div class="map-header">
   <h2>Business Closures in Oakland Chinatown</h2>
   <p class="map-description">
@@ -51,6 +54,8 @@ caption: Source: City of Oakland 2021 - 2026 business account closure records, f
   title="Business Closures in Oakland Chinatown">
 </iframe>
 ```
+
+
 
 Even before the pandemic, businesses in Chinatown had already been struggling.
 
@@ -175,6 +180,7 @@ Things are already changing. Ma said crime has gradually declined, and new busin
 Some of these actions may be producing results. According to Oakland city data, since 2024, at least 13 new businesses have opened in Chinatown, including new restaurants, a market, and a flower shop, according to interviews. 
 
 
+
 <div class="map-header">
   <h2>Newly Opened Businesses in Oakland Chinatown</h2>
   <p class="map-description">
@@ -197,6 +203,9 @@ caption: Source: City of Oakland 2024–2026 open business account records, filt
   title="Oakland Chinatown Business Map">
 </iframe>
 ```
+
+
+
 
 One of those is King Kitchen, a Cantonese restaurant on 8th Street that opened earlier this year.
 
