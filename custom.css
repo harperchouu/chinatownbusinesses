@@ -36,6 +36,34 @@ h2{
 
 }
 
+/* Chinatown photo gallery */
+.chinatown-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: min(1024px, 90vw);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 40px 0;
+  align-items: start;
+}
+
+.chinatown-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 600px) {
+  .chinatown-photos {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
 
 .article-chart {
   width: 100%;
