@@ -85,7 +85,7 @@ David Chen, owner of World Ginseng Center, said his shop now closes at 4:30 p.m.
 embed: pullquote
 cite: Sandra Ue, Constituent Services Director for District 2 Councilmember Charlene Wang
 
-“Every few years, something else happens, and even the struggling businesses, they can only go so far. At some point, they have to throw in the towel.”
+Every few years, something else happens, and even the struggling businesses, they can only go so far. At some point, they have to throw in the towel.
 ```
 Crime also increased in Chinatown during the pandemic, another factor that contributed to business closures, Ue and other community leaders said.
 
