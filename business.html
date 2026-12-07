@@ -1,5 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+  <style>
+  body {
+    margin: 0;
+  }
+
+  #map {
+    width: 100%;
+    height: 600px;
+  }
+
+  .business-icon {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  .business-icon svg {
+    display: block;
+    transition: transform 0.15s ease;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));
+  }
+
+  .business-icon:hover svg {
+    transform: scale(1.25);
+  }
+</style>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
