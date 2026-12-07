@@ -84,6 +84,13 @@ h2{
 }
 
 
+p.map-description {
+  font-size: 15px !important;
+  color: #808080 !important;
+  line-height: 1.5;
+}
+
+
 
 @media (max-width: 600px) {
   .chinatown-photos {
