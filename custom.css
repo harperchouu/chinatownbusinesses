@@ -83,15 +83,6 @@ h2{
   opacity: 1;
 }
 
-
-p.map-description {
-  font-size: 15px !important;
-  color: #808080 !important;
-  line-height: 1.5;
-}
-
-
-
 @media (max-width: 600px) {
   .chinatown-photos {
     grid-template-columns: 1fr;
@@ -117,4 +108,47 @@ p.map-description {
   .framed img {
     border-width: 6px;
   }
+}
+
+/* Map title, description and source alignment */
+.map-header,
+.map-source {
+  width: min(64rem, 95vw);
+  max-width: none;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+}
+
+/* Map title */
+.map-header h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  white-space: normal;
+}
+
+/* Map description */
+.map-header p.map-description {
+  font-size: 15px !important;
+  color: #808080 !important;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 0;
+  max-width: none;
+}
+
+/* Map spacing */
+.story-embed.business-map {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+/* Map source */
+.map-source {
+  font-size: 13px;
+  color: #808080;
+  line-height: 1.5;
+  margin-top: 8px;
+  margin-bottom: 40px;
 }
