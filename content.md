@@ -31,7 +31,9 @@ Community leaders, business owners, and residents said this wave of business clo
 
 ## Business Closures in Oakland Chinatown
 
+<p class="map-description">
 Explore the locations of businesses in Oakland Chinatown.
+</p>
 
 ``` 
 embed: iframe
@@ -170,7 +172,10 @@ Some of these actions may be producing results. According to Oakland city data, 
 
 
 ## Newly Opened Businesses in Oakland Chinatown
+
+<p class="map-description">
 Most businesses that have opened in Oakland Chinatown since 2024 are concentrated within the area outlined in blue. Each green dot represents a newly opened business.
+</p>
 
 ``` 
 embed: iframe
