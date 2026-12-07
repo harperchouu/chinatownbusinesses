@@ -89,7 +89,7 @@ Every few years, something else happens, and even the struggling businesses, the
 ```
 Crime also increased in Chinatown during the pandemic, another factor that contributed to business closures, Ue and other community leaders said.
 
-Crime data from Oakland crime incident portal shows that between 2020 and 2022, commercial burglaries rose by 10%. Auto burglaries more than doubled. Reported felony assaults rose from 27 to 34, a 26 percent increase, while misdemeanor assaults rose from 75 to 85 incidents.
+Crime data from Oakland's crime incident portal shows that between 2020 and 2022, commercial burglaries rose by 10%. Auto burglaries more than doubled. Reported felony assaults rose from 27 to 34, a 26 percent increase, while misdemeanor assaults rose from 75 to 85 incidents.
 
 ```embed
 <div class="article-chart">
