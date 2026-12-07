@@ -49,48 +49,50 @@ L.tileLayer(
 
   const businessIcon = L.divIcon({
   className: 'business-icon',
+
   html: `
-    <svg width="26" height="26" viewBox="0 0 24 24">
+    <svg width="28" height="28" viewBox="0 0 24 24"
+         xmlns="http://www.w3.org/2000/svg">
 
-      <!-- Store building -->
-      <rect
-        x="4" y="9"
-        width="16" height="13"
-        rx="1"
-        fill="#A65D37"
-        stroke="white"
-        stroke-width="1"
-      />
-
-      <!-- Store awning -->
+      <!-- House -->
       <path
-        d="M2 9 L5 2 H19 L22 9 Z"
-        fill="#A65D37"
-        stroke="white"
-        stroke-width="1.2"
+        d="M2 11 L12 2 L22 11 L19 11 L19 22
+           L5 22 L5 11 Z"
+        fill="#A63D40"
+        stroke="#FFFFFF"
+        stroke-width="1.3"
         stroke-linejoin="round"
       />
 
       <!-- Door -->
       <rect
-        x="13" y="14"
+        x="10" y="14"
         width="4" height="8"
-        fill="white"
+        fill="#FFFFFF"
       />
 
-      <!-- Window -->
+      <!-- Left window -->
       <rect
-        x="7" y="13"
-        width="4" height="5"
-        rx="0.5"
-        fill="white"
+        x="6.5" y="12"
+        width="2.5" height="3"
+        rx="0.3"
+        fill="#FFFFFF"
+      />
+
+      <!-- Right window -->
+      <rect
+        x="15" y="12"
+        width="2.5" height="3"
+        rx="0.3"
+        fill="#FFFFFF"
       />
 
     </svg>
   `,
-  iconSize: [26, 26],
-  iconAnchor: [13, 13],
-  popupAnchor: [0, -13]
+
+  iconSize: [28, 28],
+  iconAnchor: [14, 14],
+  popupAnchor: [0, -14]
 });
 
   // Load business data
