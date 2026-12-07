@@ -168,13 +168,9 @@ Ma writes down each day’s work in a logbook. Since the beginning, he’s logge
 
 “We haven’t skipped a single day,” he said.
 
-```
-embed: iframe
-source: https://www.youtube.com/embed/2ETqMnhEMjo
 size: large
-aspect: 16x9
 caption: Interview with the station manager.
-```
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2ETqMnhEMjo?si=e3KzEWoj9vtYTRE0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Others have stepped in to help, too.
 
