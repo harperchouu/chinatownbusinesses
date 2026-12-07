@@ -168,7 +168,7 @@ Ma writes down each day’s work in a logbook. Since the beginning, he’s logge
 
 “We haven’t skipped a single day,” he said.
 
-<div style="width: 100%; aspect-ratio: 16 / 9; margin: 30px auto;">
+<div style="width: min(900px, 90vw); aspect-ratio: 16 / 9; position: relative; left: 50%; transform: translateX(-50%); margin: 30px 0;">
   <iframe
     src="https://www.youtube.com/embed/2ETqMnhEMjo"
     style="width: 100%; height: 100%; border: 0; display: block;"
