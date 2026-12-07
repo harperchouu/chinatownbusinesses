@@ -6,7 +6,7 @@
   This note is a hidden comment and never appears on the website.
 -->
 
-The COVID-19 pandemic hit Oakland Chinatown hard, members of the community said. The area experienced a wave of crime, including anti-Asian violence. Street traffic slowed to a halt. Many businesses that had managed to hang on through national economic downturns and a [2015 law](https://www.sfchronicle.com/bayarea/article/Minimum-wage-hike-hurts-Oakland-Chinatown-6133798.php) that raised the city’s minimum wage - finally shuttered their doors.
+The COVID-19 pandemic hit Oakland Chinatown hard. The area experienced a wave of crime, including anti-Asian violence. Once a bustling area of the city, traffic slowed to a halt. Those businesses that had managed to hang on through national economic downturns and a 2015 law that raised the city’s minimum wage finally shuttered their doors.
 
 The impact remains visible today. 
 
@@ -25,7 +25,7 @@ The impact remains visible today.
   </div>
 </div>
 
-Oakland city data shows that since 2021, at least TK businesses have closed in Chinatown. TK, TK and TK across the area shut their doors. This number only includes closures that were independently verified by UC Berkeley, through in-person visits or interviews. It is likely an undercount. 
+Since 2021, at least 34 businesses have closed in Chinatown, according to an analysis of Oakland city data by UC Berkeley Journalism graduate students. Restaurants, spas, jewelry stores and milk tea shops across the area shut their doors. This number is likely an undercount because it only includes closures that were independently verified by UC Berkeley reporters through in-person visits or interviews, or through cross-referencing other datasets. Data from 2020 and the first half of 2021 was unavailable. 
 
 Community leaders, business owners, and residents said this wave of business closures has largely been due to repercussions of the COVID-19 pandemic.
 
@@ -46,11 +46,11 @@ aspect: 16x9
   title="Oakland Chinatown Business Map">
 </iframe>
 ```
-Businesses in Chinatown had already been struggling for over a decade.
+Even before the pandemic, businesses in Chinatown had already been struggling.
 
-Chinatown saw a wave of business closures after national economic downturns in the early 2000s, and again in 2008 trickled down to the local level, according to Sandra Ue, constituent services director for district 2 councilmember Charlene Wang, who has lived in Chinatown for 45 years and has served on the boards of the Oakland Chinatown Improvement Center and the Oakland Asian Cultural Center.
+Chinatown saw a wave of business closures after national economic downturns in the early 2000s, and again in 2008 during the financial crisis, effects trickled down to the local level, according to Sandra Ue, a constituent services director for district 2 councilmember Charlene Wang, who has lived in Chinatown for 45 years and has served on the boards of the Oakland Chinatown Improvement Center and the Oakland Asian Cultural Center.
 
-Another wave of business closures hit after Oakland passed a citywide law in 2015 that raised the minimum wage from $9 to $12.25 - driving up costs for local businesses. A business community leader [said](https://www.sfchronicle.com/bayarea/article/Minimum-wage-hike-hurts-Oakland-Chinatown-6133798.php) four restaurants and six grocery stores in the area had closed at least in part due to the law. Other businesses that did not shut their doors were struggling, Ue said.
+Another wave of business closures hit after Oakland passed a citywide law in 2015 that raised the minimum wage from $9 to $12.25 - driving up costs for local businesses. A business community leader said in an SF Chronicle article that at least four restaurants and six grocery stores in the area had closed at least in part due to the law. Other businesses that did not shut their doors were struggling, Ue said.
 
 “But they just kept thinking, ‘maybe in a few years things will pick back up,’” she said.
 
@@ -60,9 +60,9 @@ Many businesses that had managed to hold on through the years finally shuttered 
 
 Lockdowns and local health advisories meant fewer residents on the streets. On top of that, Ue said anti-Asian misinformation meant fewer visitors.
 
-Local businesses saw a drop in customers and income. Chinatown was hit particularly hard because many of its businesses are food-based - restaurants, grocery stores and produce markets - that rely on customers to buy goods in person, Ue said. And, many Chinatown businesses struggled to pivot to online sales - because their owners were older and not particularly tech savvy, or because they couldn’t afford fees required to sign up for online delivery services.
+Local businesses saw a drop in customers and income. Chinatown was hit particularly hard because many of its businesses are food-based — restaurants, grocery stores and produce markets — that rely on customers to buy goods in person, Ue said. And, many Chinatown businesses struggled to pivot to online sales because their owners were older and not particularly tech savvy, or because they couldn’t afford fees required to sign up for online delivery services.
 
-Just months into the pandemic, in March 2020, a Vietnamese restaurant told The [Berkeleyside](https://www.berkeleyside.org/2020/03/16/will-oakland-chinatown-restaurants-weather-the-storm-of-coronavirus) that business had declined by 30%. Kim Lam, the owner of Golden Peacock on Webster Street, said business had decreased by 50%. Just two years later, city data shows Golden Peacock permanently closed.
+At the start of the pandemic, in March 2020, a Vietnamese restaurant told [Berkeleyside](https://www.berkeleyside.org/2020/03/16/will-oakland-chinatown-restaurants-weather-the-storm-of-coronavirus) that business had declined by 30%. Kim Lam, the owner of Golden Peacock on Webster Street, said business had decreased by 50%. Just two years later, city data shows Golden Peacock permanently closed.
 
 Businesses that stayed open began closing earlier.
 
@@ -76,20 +76,20 @@ cite: Sandra Ue, Constituent Services Director for District 2 Councilmember Char
 
 “Every few years, something else happens, and even the struggling businesses, they can only go so far. At some point, they have to throw in the towel.”
 ```
-Crime also increased in Chinatown during the pandemic - another factor that contributed to business closures, Ue and other community leaders said.
+Crime also increased in Chinatown during the pandemic, another factor that contributed to business closures, Ue and other community leaders said.
 
-Crime data from TK shows that between 2020 and 2022, commercial burglaries rose by TK. Auto burglaries more than doubled. Vandalism increased by 60 percent. Violent crime increased by TK. 
+Crime data from Oakland crime incident portal shows that between 2020 and 2022, commercial burglaries rose by 10%. Auto burglaries more than doubled. Reported felony assaults rose from 27 to 34, a 26 percent increase, while misdemeanor assaults rose from 75 to 85 incidents.
 
 ```embed
 <div class="article-chart">
   <div class="flourish-embed flourish-chart" data-src="visualisation/31111821"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31111821/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31111821"><a href="https://public.flourish.studio/visualisation/31111821/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31111821/visualisation.json?ref=embed-script</a></div>
 </div>
 ```
-Zuolin Ma, president of the Taishan Association, remembers that from 2020 to 2023, there were a lot of robberies and an increase in violence.
+Zuolin Ma, president of the Taishan Association, remembers that from 2020 to 2023, there was an increase in violence.
 
 “Things got a lot more dangerous,” he said. 
 
-In January 2021, crime made headlines after Chinatown Chamber of Commerce President Carl Chen [told local media]([https://www.berkeleyside.org/2020/03/16/will-oakland-chinatown-restaurants-weather-the-storm-of-coronavirus](https://abc7news.com/post/oakland-chinatown-chamber-of-commerce-robbery-attack/10202793/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_b_share_drop_down-3661%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cotv_web_content_rec_v2-703*control-3787%2Cabcn_verts_postmvp_ux-672*variant_b_recency_promo-3591%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_a_control-3997%2Cabcn_verts_carousel_pos-746*variant_c_highest-4045%2Cabcn_verts_duration_badge-748*variant_a_control-4000)) that it had seen over 20 robberies and attacks in the span of just two weeks, the crimes often targeting women and the elderly.
+In January 2021, crime made headlines after Chinatown Chamber of Commerce President Carl Chen [told ABC7]([https://www.berkeleyside.org/2020/03/16/will-oakland-chinatown-restaurants-weather-the-storm-of-coronavirus](https://abc7news.com/post/oakland-chinatown-chamber-of-commerce-robbery-attack/10202793/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_b_share_drop_down-3661%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cotv_web_content_rec_v2-703*control-3787%2Cabcn_verts_postmvp_ux-672*variant_b_recency_promo-3591%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_a_control-3997%2Cabcn_verts_carousel_pos-746*variant_c_highest-4045%2Cabcn_verts_duration_badge-748*variant_a_control-4000)) that it had seen over 20 robberies and attacks in the span of just two weeks, the crimes often targeting women and the elderly.
 
 "What you're seeing is only a fraction of what has happened in Chinatown," Chan said at the time.
 
@@ -126,20 +126,20 @@ Over the last few years, city data shows that crime rates have fallen in several
 
 ---
 
-at: 70
+at: 65
 
 Foot traffic has increased.
 
 ---
 
-at: 85
+at: 75
 
 New businesses have opened.
 
 
 ```
 
-In March 2021, Ma and other volunteers formed a group to patrol Chinatown’s streets in an effort to deter crime. Twice a day, volunteers patrol the neighborhood in fluorescent yellow safety vests and sometimes carrying tasers - making sure residents and businesses are safe, and reporting any criminal activity.
+In March 2021, Ma and other volunteers formed a group to patrol Chinatown’s streets in an effort to deter crime. Twice a day, volunteers patrol the neighborhood in fluorescent yellow safety vests and sometimes carrying tasers, making sure residents and businesses are safe, and reporting any criminal activity.
 
 Ma writes down each day’s work in a logbook. Since the beginning, he’s logged 2088 entries.
 
@@ -166,7 +166,7 @@ Ue and Councilmember Charlene Wang launched a program called Boarded to Bustling
 
 Things are already changing. Ma said crime has gradually declined, and new businesses are beginning to open. 
 
-According to Oakland city data, since 2024, 13 new businesses have opened in Chinatown, including new restaurants, a market, and a flower shop. This number only includes businesses independently verified by UC Berkeley reporters. It is likely an undercount.
+Some of these actions may be producing results. According to Oakland city data, since 2024, at least 13 new businesses have opened in Chinatown, including new restaurants, a market, and a flower shop, according to interviews. 
 
 One of those is King Kitchen, a Cantonese restaurant on 8th Street that opened earlier this year.
 
@@ -174,7 +174,7 @@ Jeff Lee, who helped get the restaurant up and running, said part of the goal of
 
 “I’m the voice to say, ‘it’s okay,’ everything’s better,” he said.
 
-Since the restaurant opened, there have been lines out the door, he said. Business has been so successful that the restaurant has extended its hours from 4:30 to 8:30.
+Since the restaurant opened, there have been lines out the door. Business has been so successful that the restaurant has extended its hours from 4:30 to 8:30.
 
 Some are worried the momentum may not last.
 
@@ -185,6 +185,9 @@ Ue said raising the minimum wage will disproportionately affect small immigrant 
 Before the city council vote, she said, there was positive momentum and real hope of a better future for Chinatown. Now, everything is in question.
 
 “We have an idea of where the future is headed, which is going to be a very drastic and disheartening future for our Chinatown community,” Ue said. “Honestly, I am at a loss for how we’ve going to move forward from this, but I’m sure we’ll figure out a way.”
+
+
+
 
 
 
