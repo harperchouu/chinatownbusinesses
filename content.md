@@ -6,7 +6,7 @@
   This note is a hidden comment and never appears on the website.
 -->
 
-The COVID-19 pandemic hit Oakland Chinatown hard, members of the community said. The area experienced a wave of crime, including anti-Asian violence. Street traffic slowed to a halt. Many businesses that had managed to hang on through national economic downturns and a [2015 law](https://www.sfchronicle.com/bayarea/article/Minimum-wage-hike-hurts-Oakland-Chinatown-6133798.php)that raised the city’s minimum wage - finally shuttered their doors.
+The COVID-19 pandemic hit Oakland Chinatown hard, members of the community said. The area experienced a wave of crime, including anti-Asian violence. Street traffic slowed to a halt. Many businesses that had managed to hang on through national economic downturns and a [2015 law](https://www.sfchronicle.com/bayarea/article/Minimum-wage-hike-hurts-Oakland-Chinatown-6133798.php) that raised the city’s minimum wage - finally shuttered their doors.
 
 The impact remains visible today. 
 
@@ -167,6 +167,14 @@ In March 2021, Ma and other volunteers formed a group to patrol Chinatown’s st
 Ma writes down each day’s work in a logbook. Since the beginning, he’s logged 2088 entries.
 
 “We haven’t skipped a single day,” he said.
+
+```
+embed: iframe
+source: https://www.youtube.com/embed/2ETqMnhEMjo
+size: large
+aspect: 16x9
+caption: Interview with the station manager.
+```
 
 Others have stepped in to help, too.
 
