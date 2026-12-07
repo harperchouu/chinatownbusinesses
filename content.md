@@ -168,6 +168,20 @@ Things are already changing. Ma said crime has gradually declined, and new busin
 
 Some of these actions may be producing results. According to Oakland city data, since 2024, at least 13 new businesses have opened in Chinatown, including new restaurants, a market, and a flower shop, according to interviews. 
 
+``` 
+embed: iframe
+lock_scroll: true
+aspect: 16x9
+
+<iframe
+  src="./open.html"
+  width="100%"
+  height="600"
+  style="border: none;"
+  title="Oakland Chinatown Business Map">
+</iframe>
+```
+
 One of those is King Kitchen, a Cantonese restaurant on 8th Street that opened earlier this year.
 
 Jeff Lee, who helped get the restaurant up and running, said part of the goal of moving into Oakland Chinatown was to encourage other businesses to do so, too. 
