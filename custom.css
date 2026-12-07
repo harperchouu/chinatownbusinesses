@@ -49,12 +49,31 @@ h2{
   align-items: start;
 }
 
+.chinatown-photos .mask {
+    opacity: 0;
+    background-color: rgba(219,127,8, 0.7); 
+    transition: all 0.4s ease-in-out;
+}
+
 .chinatown-photos img {
   display: block;
   width: 100%;
   height: auto;
   object-fit: contain;
+  transition: all 0.2s linear;
 }
+
+.chinatown-photos .mask:hover {
+    opacity: 1;
+
+}
+
+.chinatown-photos img:hover {
+    transform: scale(1.1);
+
+}
+
+
 
 /* Mobile responsive layout */
 @media (max-width: 600px) {
