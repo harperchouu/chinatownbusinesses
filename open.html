@@ -83,33 +83,66 @@
     })
     .then(data => {
 
-      L.geoJSON(data, {
+ L.geoJSON(data, {
 
-        pointToLayer: function(feature, latlng) {
-          return L.circleMarker(latlng, {
-            radius: 6,
-            fillColor: '#218739',
-            color: '#218739',
-            weight: 1,
-            fillOpacity: 0.85
-          });
-        },
+  // Style for area boundaries
+  style: function(feature) {
 
-        onEachFeature: function(feature, layer) {
+    const type = feature.geometry.type;
 
-          const properties = feature.properties || {};
+    if (
+      type === 'LineString' ||
+      type === 'MultiLineString' ||
+      type === 'Polygon' ||
+      type === 'MultiPolygon'
+    ) {
+      return {
+        color: '#C62828',
+        weight: 4,
+        opacity: 1,
+        fillOpacity: 0
+      };
+    }
 
-          const name = properties.Name || 'Unknown business';
+    // Style for business points
+    return {
+      color: '#D3D3D3',
+      weight: 1.5,
+      fillColor: '#218739',
+      fillOpacity: 0.85,
+      opacity: 1
+    };
 
-          const address = properties.Address || '';
+  },
 
-          layer.bindPopup(
-            <strong>${escapeHTML(name)}</strong><br>
-            ${escapeHTML(address)}
-          );
-        }
+  // Business markers
+  pointToLayer: function(feature, latlng) {
+    return L.circleMarker(latlng, {
+      radius: 6,
+      fillColor: '#218739',
+      color: '#D3D3D3',
+      weight: 1.5,
+      opacity: 1,
+      fillOpacity: 0.85
+    });
+  },
 
-      }).addTo(map);
+  // Popup
+  onEachFeature: function(feature, layer) {
+
+    const properties = feature.properties || {};
+
+    const name = properties.Name || 'Unknown business';
+    const address = properties.Address || '';
+
+    layer.bindPopup(`
+      <strong>${escapeHTML(name)}</strong><br>
+      ${escapeHTML(address)}
+    `);
+
+  }
+
+}).addTo(map);
 
     })
     .catch(error => console.error(error));
