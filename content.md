@@ -176,11 +176,13 @@ Jeff Lee, who helped get the restaurant up and running, said part of the goal of
 
 Since the restaurant opened, there have been lines out the door. Business has been so successful that the restaurant has extended its hours from 4:30 to 8:30.
 
+```
 embed: image
-source: assets/chinatowngeneral2.jpg
-alt: Commuters waiting on a crowded platform
-caption: chinatowngeneral
+source: chinatowngeneral2.jpg
+alt: A street in Oakland Chinatown
+caption: Oakland Chinatown.
 size: full
+```
 
 Some are worried the momentum may not last.
 
