@@ -176,6 +176,12 @@ Jeff Lee, who helped get the restaurant up and running, said part of the goal of
 
 Since the restaurant opened, there have been lines out the door. Business has been so successful that the restaurant has extended its hours from 4:30 to 8:30.
 
+embed: image
+source: assets/chinatowngeneral2.jpg
+alt: Commuters waiting on a crowded platform
+caption: chinatowngeneral
+size: full
+
 Some are worried the momentum may not last.
 
 On Dec. 2, Oakland City Council voted to place minimum wage on the ballot in 2028. If passed, the city’s minimum wage would be raised to $30.
