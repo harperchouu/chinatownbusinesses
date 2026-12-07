@@ -180,7 +180,7 @@ Since the restaurant opened, there have been lines out the door. Business has be
 embed: image
 source: chinatowngeneral2.jpg
 alt: A street in Oakland Chinatown
-caption: Oakland Chinatown.
+caption: New businesses are opening in Oakland Chinatown, helping revitalize the neighborhood.
 size: full
 ```
 
