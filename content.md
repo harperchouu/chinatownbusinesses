@@ -41,6 +41,7 @@ embed: iframe
 lock_scroll: true
 aspect: 16x9
 class: business-map
+caption: Source: City of Oakland 2021 - 2026 business account closure records, filtered by Chinatown’s geographic boundaries, cross-referenced with yearly Wa Sung Community Service Club directories and California Secretary of State business records, and independently verified through in-person visits and phone interviews.
 
 <iframe
   src="./business.html"
@@ -50,10 +51,6 @@ class: business-map
   title="Business Closures in Oakland Chinatown">
 </iframe>
 ```
-
-<div class="map-source">
-  Source: City of Oakland business data and reporting by UC Berkeley Journalism graduate students.
-</div>
 
 Even before the pandemic, businesses in Chinatown had already been struggling.
 
@@ -190,6 +187,7 @@ embed: iframe
 lock_scroll: true
 aspect: 16x9
 class: business-map
+caption: Source: City of Oakland 2024–2026 open business account records, filtered by Chinatown’s geographic boundaries, cross-referenced with yearly Wa Sung Community Service Club directories and California Secretary of State business records, and independently verified through in-person visits and phone interviews.
 
 <iframe
   src="./open.html"
@@ -199,10 +197,6 @@ class: business-map
   title="Oakland Chinatown Business Map">
 </iframe>
 ```
-
-<div class="map-source">
-  Source: City of Oakland 2024 - 2026 0pen business account records, filtered by Chinatown’s geographic boundaries, cross-referenced with yearly Wa Sung Community Service Club directories and California Secretary of State business records, and independently verified through in-person visits and phone interviews.
-</div>
 
 One of those is King Kitchen, a Cantonese restaurant on 8th Street that opened earlier this year.
 
