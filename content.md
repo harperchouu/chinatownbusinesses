@@ -220,7 +220,7 @@ embed: image
 source: chinatowngeneral2.jpg
 alt: A street in Oakland Chinatown
 caption: New businesses are opening in Oakland Chinatown, helping revitalize the neighborhood.
-size: full
+size: large
 ```
 
 Some are worried the momentum may not last.
