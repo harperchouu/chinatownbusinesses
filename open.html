@@ -12,6 +12,7 @@
   >
 
   <style>
+
     html, body {
       width: 100%;
       height: 100%;
@@ -38,6 +39,7 @@
     .leaflet-bottom.leaflet-right {
       z-index: 1000;
     }
+
   </style>
 </head>
 
@@ -71,14 +73,6 @@
     '<a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a>'
   );
 
-  // Create a separate pane for the highlighted area
-  map.createPane('areaPane');
-  map.getPane('areaPane').style.zIndex = 390;
-
-  // Create a separate pane for business points
-  map.createPane('businessPane');
-  map.getPane('businessPane').style.zIndex = 450;
-
   // Load newly opened business data
   fetch('assets/openbusiness.geojson')
     .then(response => {
@@ -87,69 +81,39 @@
       }
       return response.json();
     })
-
     .then(data => {
 
-      // Draw the highlighted area
       L.geoJSON(data, {
 
-        pane: 'areaPane',
-
-        filter: function(feature) {
-          return feature.geometry.type === 'Polygon' ||
-                 feature.geometry.type === 'MultiPolygon';
-        },
-
-        style: function(feature) {
-          return {
-            color: '#C62828',
-            weight: 3.5,
-            opacity: 1,
-            fillColor: '#C62828',
-            fillOpacity: 0.05
-          };
-        },
+           pointToLayer: function(feature, latlng) {
+        return L.circleMarker(latlng, {
+          radius: 6,
+          fillColor: '#218739',
+          color: '#D3D3D3',
+          weight: 1.5,
+          opacity: 1,
+          fillOpacity: 0.85
+        });
+      
+      },
 
         onEachFeature: function(feature, layer) {
+
+          const properties = feature.properties || {};
+
+          const name = properties.Name || 'Unknown business';
+
+          const address = properties.Address || '';
+
           layer.bindPopup(
-            'Most of the newly opened businesses are concentrated in this area.'
+            <strong>${escapeHTML(name)}</strong><br>
+            ${escapeHTML(address)}
           );
         }
 
       }).addTo(map);
 
-L.geoJSON(data, {
-
-  pane: 'areaPane',
-
-  filter: function(feature) {
-    return feature.geometry.type === 'Polygon' ||
-           feature.geometry.type === 'MultiPolygon' ||
-           feature.geometry.type === 'LineString' ||
-           feature.geometry.type === 'MultiLineString';
-  },
-
-  style: function(feature) {
-    return {
-      color: '#C62828',
-      weight: 4,
-      opacity: 1,
-      fillOpacity: 0,
-      lineCap: 'round',
-      lineJoin: 'round'
-    };
-  },
-
-  onEachFeature: function(feature, layer) {
-    layer.bindPopup(
-      'Most of the newly opened businesses are concentrated in this area.'
-    );
-  }
-
-}).addTo(map);
-
     })
-
     .catch(error => console.error(error));
 
   function escapeHTML(value) {
