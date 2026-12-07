@@ -168,6 +168,10 @@ Things are already changing. Ma said crime has gradually declined, and new busin
 
 Some of these actions may be producing results. According to Oakland city data, since 2024, at least 13 new businesses have opened in Chinatown, including new restaurants, a market, and a flower shop, according to interviews. 
 
+
+## Newly Opened Businesses in Oakland Chinatown
+Most businesses that have opened in Oakland Chinatown since 2024 are concentrated within the area outlined in blue. Each green dot represents a newly opened business.
+
 ``` 
 embed: iframe
 lock_scroll: true
