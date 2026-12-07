@@ -18,7 +18,7 @@ The impact remains visible today.
     <img src="assets/for sale-4.jpg" alt="Closed business 2">
   </div>
   <div class="photo-item">
-    <img src="assets/for sale.jpg" alt="Closed business 3">
+    <img src="assets/IMG_2452.JPG" alt="Closed business 3">
   </div>
   <div class="photo-item">
     <img src="assets/for sale-6.jpg" alt="Closed business 4">
