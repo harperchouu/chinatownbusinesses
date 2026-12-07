@@ -118,41 +118,35 @@
 
       }).addTo(map);
 
+L.geoJSON(data, {
 
-      // Draw business points
-      L.geoJSON(data, {
+  pane: 'areaPane',
 
-        filter: function(feature) {
-          return feature.geometry.type === 'Point' ||
-                 feature.geometry.type === 'MultiPoint';
-        },
+  filter: function(feature) {
+    return feature.geometry.type === 'Polygon' ||
+           feature.geometry.type === 'MultiPolygon' ||
+           feature.geometry.type === 'LineString' ||
+           feature.geometry.type === 'MultiLineString';
+  },
 
-        pointToLayer: function(feature, latlng) {
-          return L.circleMarker(latlng, {
-            pane: 'businessPane',
-            radius: 6,
-            fillColor: '#218739',
-            color: '#D3D3D3',
-            weight: 1.5,
-            opacity: 1,
-            fillOpacity: 0.85
-          });
-        },
+  style: function(feature) {
+    return {
+      color: '#C62828',
+      weight: 4,
+      opacity: 1,
+      fillOpacity: 0,
+      lineCap: 'round',
+      lineJoin: 'round'
+    };
+  },
 
-        onEachFeature: function(feature, layer) {
+  onEachFeature: function(feature, layer) {
+    layer.bindPopup(
+      'Most of the newly opened businesses are concentrated in this area.'
+    );
+  }
 
-          const properties = feature.properties || {};
-
-          const name = properties.Name || 'Unknown business';
-          const address = properties.Address || '';
-
-          layer.bindPopup(`
-            <strong>${escapeHTML(name)}</strong><br>
-            ${escapeHTML(address)}
-          `);
-        }
-
-      }).addTo(map);
+}).addTo(map);
 
     })
 
