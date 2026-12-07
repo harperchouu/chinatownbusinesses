@@ -10,43 +10,12 @@ The COVID-19 pandemic hit Oakland Chinatown hard, members of the community said.
 
 The impact remains visible today. 
 
-``` 
-embed: grid
-columns: 2
-aspect: 3x2
-gap: 1rem
-size: large
-
----
-embed: image
-source: for sale-3.jpg
-alt: closed business 1
-
----
-embed: image
-source: for sale-4.jpg
-alt: closed business 2
-
-```
-
-``` 
-embed: grid
-columns: 2
-aspect: 3x2
-gap: 1rem
-size: large
-
----
-embed: image
-source: for sale.jpg
-alt: closed business3
-
----
-embed: image
-source: for sale-6.jpg
-alt: closed business4
-
-```
+<div class="chinatown-photos">
+  <img src="assets/for sale-3.jpg" alt="Closed business 1">
+  <img src="assets/for sale-4.jpg" alt="Closed business 2">
+  <img src="assets/for sale.jpg" alt="Closed business 3">
+  <img src="assets/for sale-6.jpg" alt="Closed business 4">
+</div>
 
 Oakland city data shows that since 2021, at least TK businesses have closed in Chinatown. TK, TK and TK across the area shut their doors. This number only includes closures that were independently verified by UC Berkeley, through in-person visits or interviews. It is likely an undercount. 
 
