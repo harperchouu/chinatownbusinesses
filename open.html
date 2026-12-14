@@ -25,7 +25,7 @@
       height: 100%;
     }
 
-    /* Map attribution */
+   
     .leaflet-control-attribution {
       display: block !important;
       visibility: visible !important;
@@ -51,7 +51,7 @@
 
 <script>
 
-  // Initialize map
+
   const map = L.map('map', {
     attributionControl: true
   }).setView(
@@ -59,7 +59,7 @@
     16
   );
 
-  // Add OpenStreetMap basemap
+
   L.tileLayer(
     'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
     {
@@ -68,12 +68,12 @@
     }
   ).addTo(map);
 
-  // Set Leaflet attribution
+
   map.attributionControl.setPrefix(
     '<a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a>'
   );
 
-  // Load newly opened business data
+
   fetch('assets/final1.geojson')
     .then(response => {
       if (!response.ok) {
@@ -88,8 +88,8 @@
         pointToLayer: function(feature, latlng) {
           return L.circleMarker(latlng, {
             radius: 6,
-            fillColor: '#218739',
-            color: '#218739',
+            fillColor: '#bc90e8',
+            color: '#000000',
             weight: 1,
             fillOpacity: 0.85
           });
